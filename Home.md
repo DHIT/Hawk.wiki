@@ -1,1 +1,1 @@
-Welcome to the CoffeeMusic wiki!
+Welcome to the Hawk wiki!

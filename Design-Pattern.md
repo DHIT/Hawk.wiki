@@ -4,5 +4,7 @@ São classes destinadas a realizar operações de IO em algum tipo de repositór
 
 
 `public interface IMyDAO {
+
            void insert(MyEntity myEntity);
+
 }`

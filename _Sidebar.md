@@ -1,1 +1,1 @@
-# [Source Code](https://github.com/DHIT/Hawk/)
+[Source Code](https://github.com/DHIT/Hawk/)

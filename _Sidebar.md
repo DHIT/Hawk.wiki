@@ -1,2 +1,1 @@
-# Design Pattern
-* <https://github.com/DHIT/Hawk/wiki/Design-Pattern>
+# [Source Code](https://github.com/DHIT/Hawk/)

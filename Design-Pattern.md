@@ -1,5 +1,5 @@
 # Entity
-# DAO - Data Access Object
-# BO - Business Object
+# DAO
+# BO
 # Controller
 # Helper
